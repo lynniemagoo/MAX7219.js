@@ -252,7 +252,7 @@ async function clock() {
         const now = new Date()
         let hours = now.getHours()
         let minutes = now.getMinutes()
-        let isPm = hours > 12
+        let isPm = hours >= 12
         if (hours === 0) hours = 12
         if (hours > 12) hours -= 12
         const hourUpper = Math.trunc(hours / 10)

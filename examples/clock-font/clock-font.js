@@ -225,7 +225,7 @@ async function displayTime12H(display, controllerCount, durationMs) {
   for (let i = 0; i < 5; i++) {
     for (let fc = 0; fc < 4; fc++) {
       let hours = now.getHours()
-      const amPm = hours > 12 ? 'p' : 'a'
+      const amPm = hours >= 12 ? 'p' : 'a'
       if (hours === 0) hours = 12
       if (hours > 12) hours -= 12
       // ensure padded to 2 characters.
